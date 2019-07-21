@@ -55,7 +55,6 @@ path                    | File path in Google Drive
 id                      | Unique [Google Drive File ID](https://developers.google.com/drive/api/v3/about-files)
 shared                  | Is shared in Google Drive to other users (true/false)
 
-
 The configuration file also specifies the location of credentials for Google Drive and Ouath API access.
 
 Name		| Description
@@ -64,4 +63,15 @@ gdrive_auth	| file path of Google Drive account authorization. Ignored if provid
 oauth_id	| file path of Google Oauth Client ID credentials. (App's permission to use API).
 
 See the [Default YAML Configuration File](#default-yaml-configuration-file) for more details.
+
+## HTTP Proxy
+
+To relay kumodd access though an HTTP proxy, specify the proxy in config/config.yml:
+``` yaml
+proxy:
+  host: proxy.host.com
+  port: 8888 (optional)
+  user: username (optional)
+  pass: password (optional)
+```
 

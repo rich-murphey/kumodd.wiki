@@ -44,13 +44,3 @@ office	| Documents, spreadsheets and presentations
 image	| Image files
 audio	| Audio files
 video	| Video files
-
-To relay kumodd access though an HTTP proxy, specify the proxy in config/config.yml:
-``` yaml
-proxy:
-  host: proxy.host.com
-  port: 8888 (optional)
-  user: username (optional)
-  pass: password (optional)
-```
-
