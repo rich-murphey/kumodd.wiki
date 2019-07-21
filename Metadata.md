@@ -36,3 +36,10 @@ verification of accuracy.  Given a downloaded file set, kumodd -verify will veri
 file system time stamps are equal to the time stamps that were retrieved from the Google
 Drive API.
 
+## Duplicate File Names
+
+Google Drive folders can hold duplicate file names that are differentiated by their
+version number. Unix and Windows file systems require filenames within a folder are
+unique.  So, for version number > 1, kumodd appends '(version)' before the extension.
+For example: ./My Drive/Untitled document(12).pdf
+
