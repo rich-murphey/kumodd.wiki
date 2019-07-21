@@ -70,7 +70,7 @@ See the [Default YAML Configuration File](#default-yaml-configuration-file) for 
 
 ## HTTP Proxy
 
-To relay kumodd access though an HTTP proxy, specify the proxy in config/config.yml:
+To optionally relay kumodd access though an HTTP proxy, specify the proxy in config/config.yml:
 ``` yaml
 proxy:
   host: proxy.host.com
