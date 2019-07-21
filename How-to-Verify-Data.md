@@ -1,7 +1,3 @@
-This section and the following section, [How to Verify Data Using Other
-Tools](#how-to-verify-data-using-other-tools), are intended to provide a foundation
-for verifiable procedures that use Kumodd.
-
 There are two ways Kumodd can verify data: with or without retrieving metadata from
 Google Drive.  When listing (-list or -l option), Kumodd retrieves metadata from Google
 Drive and verifies local data are consistent with Google Drive.  
