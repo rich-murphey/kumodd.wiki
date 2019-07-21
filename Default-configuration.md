@@ -1,5 +1,3 @@
-## Default YAML Configuration File
-
 If config/config.yml does not exist, kumodd will create it, as shown below.
 
 ``` yaml

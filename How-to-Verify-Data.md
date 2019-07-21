@@ -1,5 +1,3 @@
-## How to Verify Data
-    
 This section and the following section, [How to Verify Data Using Other
 Tools](#how-to-verify-data-using-other-tools), are intended to provide a foundation
 for verifiable procedures that use Kumodd.

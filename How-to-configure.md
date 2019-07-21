@@ -1,5 +1,3 @@
-## How to Configure
-
 Command line arguments are used for configuration specific to a data set or case, while
 a YAML file is used for configuration items not specific to a data set or case.  This is
 intended to support reproducibility. The configuration file contains:

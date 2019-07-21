@@ -1,7 +1,6 @@
-## How to Setup
-
-To setup kumodd, install python and git, then install kumodd and requirements, obtain an Oauth ID required for
-Google API use, and finally, authorize access to the specified account.
+To setup kumodd, install python and git, then install kumodd and requirements, obtain an
+Oauth ID required for Google API use, and finally, authorize access to the specified
+account.
 
 1. Install python 3 and git. Then download kumodd and install the dependencies.
 

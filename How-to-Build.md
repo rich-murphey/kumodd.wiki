@@ -1,5 +1,3 @@
-## Developer Notes
-
 To build kumodd.exe for windows, one options to install the [Chocolatey package
 manager](https://chocolatey.org/docs/installation), and then:
 

@@ -1,4 +1,4 @@
-## Usage examples
+## Usage Examples
 
 To list all documents (google doc, .doc, .docx, .odt etc), use:
 ``` shell

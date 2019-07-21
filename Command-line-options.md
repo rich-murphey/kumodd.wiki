@@ -1,5 +1,3 @@
-## Command Line Options
-
     ./kumodd.py [flags]
 
     flags:
