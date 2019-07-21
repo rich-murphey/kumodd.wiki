@@ -1,0 +1,43 @@
+## Usage examples
+
+To list all documents (google doc, .doc, .docx, .odt etc), use:
+``` shell
+kumodd.py -l doc
+Created (UTC)            Last Modified (UTC)      Remote Path                   Revision   Modified by      Owner            MD5                       
+2019-06-24T05:04:47.055Z 2019-06-24T05:41:17.095Z My Drive/Untitled document    3          Johe Doe         Johe Doe         -
+2019-05-18T06:16:19.084Z 2019-05-18T06:52:49.972Z My Drive/notes.docx           1          Johe Doe         Johe Doe         1376e9bf5fb781c3e428356b4b9aa21c
+2019-05-16T23:34:42.665Z 2019-05-17T22:18:07.705Z My Drive/Letter to John.docx  1          Johe Doe         Johe Doe         4cb0b987cb879d48f56e4fd2cfd57d83
+2019-04-12T16:21:48.867Z 2019-04-12T16:21:55.245Z My Drive/Todo List            27         Johe Doe         Johe Doe         -                   
+```
+
+Download (-d) all documents to ./download (the default location):
+
+    kumodd.py -d doc
+
+Download (-d) all PDF files to path (-p) /home/user/Desktop/:
+
+    kumodd.py -d pdf -p /home/user/Desktop/
+
+By default, native Google Apps files (docs, sheets and slides) are downloaded in PDF
+format. To instead download them in LibreOffice format, use the '--nopdf' option.
+
+By default, every available revision is downloaded unless --norevisions is specified, in
+which case only the current file (latest revision) is downloaded.  Previous
+revisions are saved as filename_(revision id_last modified date).
+
+To download all of the files listed in a previously generated CSV file, use:
+
+    kumodd.py -csv ./filelist-username.csv
+
+To verify the files' MD5, size, Last Modified, and Last Accessed time, and MD5 of
+metadata, use:
+
+    kumodd.py -verify -col verify
+
+## Duplicate File Names
+
+Google Drive folders can hold duplicate file names that are differentiated by their
+version number. Unix and Windows file systems require filenames within a folder are
+unique.  So, for version number > 1, kumodd appends '(version)' before the extension.
+For example: ./My Drive/Untitled document(12).pdf
+
