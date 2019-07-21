@@ -2,7 +2,9 @@ Command line arguments are used for configuration specific to a data set or case
 a YAML file is used for configuration items not specific to a data set or case.  This is
 intended to support reproducibility. The configuration file contains:
 
-Specify named sets of CSV columns under the 'csv_columns' key.  'owners' is a named set of
+## Selecting Columns for Output
+
+Select a set of columns listed under the 'csv_columns' key.  'owners' is a named set of
 columns.  These columns may be selected using 'kumodd.py -col owners'.  See the [Default
 YAML Configuration File](#default-yaml-configuration-file) for a complete list of named
 column sets.
@@ -54,6 +56,8 @@ mimeType		| MIME file type
 path                    | File path in Google Drive 
 id                      | Unique [Google Drive File ID](https://developers.google.com/drive/api/v3/about-files)
 shared                  | Is shared in Google Drive to other users (true/false)
+
+## Google Drive Credentials
 
 The configuration file also specifies the location of credentials for Google Drive and Ouath API access.
 
