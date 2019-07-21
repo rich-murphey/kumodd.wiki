@@ -6,7 +6,7 @@ intended to support reproducibility. The configuration file contains:
 
 Select a set of columns listed under the 'csv_columns' key.  'owners' is a named set of
 columns.  These columns may be selected using 'kumodd.py -col owners'.  See the [Default
-YAML Configuration File](#default-yaml-configuration-file) for a complete list of named
+YAML Configuration File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration) for a complete list of named
 column sets.
 
 ``` yaml
@@ -36,7 +36,7 @@ csv_title:
   fullpath:  Full Path
 ```
 
-[Example raw metadata](#example-raw-metadata) shows a variety of available metadata.
+[Example raw metadata](https://github.com/rich-murphey/kumodd/wiki/Example-Metadata) shows a variety of available metadata.
 They include:
 
 CSV Columns		| Description 
@@ -66,7 +66,7 @@ Name		| Description
 gdrive_auth	| file path of Google Drive account authorization. Ignored if provided on command line.
 oauth_id	| file path of Google Oauth Client ID credentials. (App's permission to use API).
 
-See the [Default YAML Configuration File](#default-yaml-configuration-file) for more details.
+See the [Default YAML Configuration File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration) for more details.
 
 ## HTTP Proxy
 

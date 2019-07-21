@@ -2,7 +2,7 @@
 
 Kumodd verifies both data and metadata. Files are verified by comparing the MD5, size,
 and Last Modified time.  Kumodd can report whether each matches the metadata, as shown
-in [How to Verify Data](#how-to-verify-data).
+in [How to Verify Data](https://github.com/rich-murphey/kumodd/wiki/How-to-Verify-Data).
 
 Metadata		| Description
 :----			| :----
