@@ -5,6 +5,7 @@
         (default: './download')
       -d,--download: <all|doc|xls|ppt|text|pdf|office|image|audio|video|other>: Download files and create directories, optionally filtered by category
       -l,--list: <all|doc|xls|ppt|text|pdf|office|image|audio|video|other>: List files and directories, optionally filtered by category
+      -q,--query: metadata query (filter)
       --log: <DEBUG|INFO|WARNING|ERROR|CRITICAL>: Set the level of logging detail.
         (default: 'ERROR')
       -m,--metadata_destination: Destination folder for metadata information

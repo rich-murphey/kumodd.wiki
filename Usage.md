@@ -10,6 +10,22 @@ Created (UTC)            Last Modified (UTC)      Remote Path                   
 2019-04-12T16:21:48.867Z 2019-04-12T16:21:55.245Z My Drive/Todo List            27         Johe Doe         Johe Doe         -                   
 ```
 
+The filter option limits output to a selected category of files.  A file's category is
+determined its mime type.
+
+Filter	| Description 
+:------	| :-----------
+all	| All files stored in the account
+doc	| Documents: Google Docs, doc, docx, odt
+xls	| Spreadsheets: Google Sheets, xls, xlsx, ods
+ppt	| Presentations: Google Slides, ppt, pptx, odp
+text	| Text/source code files
+pdf	| PDF files
+office	| Documents, spreadsheets and presentations
+image	| Image files
+audio	| Audio files
+video	| Video files
+
 Download (-d) all documents to ./download (the default location):
 
     kumodd.py -d doc

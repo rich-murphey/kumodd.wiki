@@ -39,4 +39,3 @@ md5Checksum key, result in a invalid MD5.  This is intermittent, but should be l
 to those having "spaces: [photos]" in the metadata.  It might be useful to have a
 command line option to ignore an invalid md5Checksum when a file has spaces: [photos],
 and replace it with a computed MD5.
-
