@@ -26,7 +26,7 @@ Files modified on or after 1/1/2012 00:00:00 UTC:
 
 files created in 2010 and 2011:
 
-	./kumodd -d all -q "( createdTime >= '2010-001-01T00:00:00' ) and ( createdTime < '2012-001-01T00:00:00' )"
+	./kumodd -d all -q "( createdTime >= '2010-001-01T00:00:00' ) and ( createdTime < '2012-001-01T00:00:00' )" 
 
 Dates are in RFC3339 format, and the default timezone is UTC.
 
@@ -42,6 +42,5 @@ doc | mimetype contains 'application/msword' or mimetype contains 'application/v
  text |  mimetype contains 'text/'
  pdf |  mimetype contains 'pdf'
  image |  mimetype contains 'image/' or mimetype contains 'photo' or mimetype contains 'drawing'
- audio |  mimetype contains 'audio/
- video |  mimetype contains 'video/
-                    
+ audio |  mimetype contains 'audio/'
+ video |  mimetype contains 'video/'
