@@ -1,0 +1,48 @@
+Use search query to limit results by the file's metadata.
+
+For more details on the query syntax, see the [API Referencce](https://developers.google.com/drive/api/v3/search-shareddrives).
+
+## Examples
+
+File names that match *2014*:
+
+	./kumodd -d all -q "title contains '2014'"
+
+Exclude files names that match 'hello':
+
+	./kumodd -d all -q "not name contains 'hello'"
+
+Full text search of file contents, for files that contain the word 'thorax':
+
+	./kumodd -d all -q "fullText contains 'thorax'"
+
+Files edited by a given user:
+
+	./kumodd -d all -q "'john.doe@gmail.com' in writers"
+
+Files modified on or after 1/1/2012 00:00:00 UTC:
+
+	./kumodd -d all -q "modifiedTime > '2012-01-01T00:00:00'"
+
+files created in 2010 and 2011:
+
+	./kumodd -d all -q "( createdTime >= '2010-001-01T00:00:00' ) and ( createdTime <
+'2012-001-01T00:00:00' )"
+
+Dates are in RFC3339 format, and the default timezone is UTC.
+
+## Equivalent Filters
+
+[Usage Examples](https://github.com/rich-murphey/kumodd/wiki/Usage) shows various filters. Each filter has an equivalent query, as follows.
+
+Filter | Equivalent Query
+:----- | :-----
+doc | mimetype contains 'application/msword' or mimetype contains 'application/vnd.openxmlformats-officedocument.wordprocessingml' or mimetype contains 'application/vnd.ms-word' or mimetype contains 'application/vnd.google-apps.document'
+ xls |  mimetype contains 'application/vnd.ms-excel' or mimetype contains 'application/vnd.openxmlformats-officedocument.spreadsheetml' or mimetype contains 'application/vnd.google-apps.spreadsheet'
+ ppt | mimetype contains 'application/vnd.ms-powerpoint' or mimetype contains 'application/vnd.openxmlformats-officedocument.presentationml' or mimetype contains 'application/vnd.google-apps.presentation'
+ text |  mimetype contains 'text/'
+ pdf |  mimetype contains 'pdf'
+ image |  mimetype contains 'image/' or mimetype contains 'photo' or mimetype contains 'drawing'
+ audio |  mimetype contains 'audio/
+ video |  mimetype contains 'video/
+                    
