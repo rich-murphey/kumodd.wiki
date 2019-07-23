@@ -1,7 +1,5 @@
 Use search query to limit results by the file's metadata.
 
-For more details on the query syntax, see the [API Referencce](https://developers.google.com/drive/api/v3/search-shareddrives).
-
 ## Examples
 
 File names that match *2014*:
@@ -29,6 +27,8 @@ files created in 2010 and 2011:
 	./kumodd -d all -q "( createdTime >= '2010-001-01T00:00:00' ) and ( createdTime < '2012-001-01T00:00:00' )" 
 
 Dates are in RFC3339 format, and the default timezone is UTC.
+
+For more details on the query syntax, see the [Google Drive API Referencce](https://developers.google.com/drive/api/v3/search-shareddrives).
 
 ## Equivalent Filters
 
