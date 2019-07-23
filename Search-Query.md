@@ -2,27 +2,27 @@ Use search query to limit results by the file's metadata.
 
 ## Examples
 
-File names that match \*2014\*:
+Download all files names that match \*2014\*:
 
 	./kumodd -d all -q "title contains '2014'"
 
-Exclude files names that match 'hello':
+Download all files except files names that match \*hello\*:
 
 	./kumodd -d all -q "not name contains 'hello'"
 
-Full text search of file contents, for files that contain the word 'thorax':
+Download all files that contain the word 'thorax'. This is a full text search of file contents.
 
 	./kumodd -d all -q "fullText contains 'thorax'"
 
-Files edited by a given user:
+Download all files edited by a given user:
 
 	./kumodd -d all -q "'john.doe@gmail.com' in writers"
 
-Files modified on or after 1/1/2012 00:00:00 UTC:
+Download all files modified on or after 1/1/2012 00:00:00 UTC:
 
 	./kumodd -d all -q "modifiedTime > '2012-01-01T00:00:00'"
 
-files created in 2010 and 2011:
+Download all files created in 2010 and 2011:
 
 	./kumodd -d all -q "( createdTime >= '2010-001-01T00:00:00' ) and ( createdTime < '2012-001-01T00:00:00' )" 
 
