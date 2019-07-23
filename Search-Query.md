@@ -32,7 +32,9 @@ Dates are in RFC3339 format, and the default timezone is UTC.
 
 ## Equivalent Filters
 
-[Usage Examples](https://github.com/rich-murphey/kumodd/wiki/Usage) shows various filters. Each filter has an equivalent query, as follows.
+[How to Use Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Use-Kumodd) shows
+examples of using filiters (eg. doc, pdf, etc). Each filter has an equivalent query, as
+follows.
 
 Filter | Equivalent Query
 :----- | :-----
