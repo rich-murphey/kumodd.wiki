@@ -2,7 +2,7 @@ Use search query to limit results by the file's metadata.
 
 ## Examples
 
-File names that match *2014*:
+File names that match \*2014\*:
 
 	./kumodd -d all -q "title contains '2014'"
 
