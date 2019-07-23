@@ -3,16 +3,17 @@ Kumodd is a command line utility.
 ## Installing Kmodd on Windows
 
 To install Kumodd on Windows, download kumodd.exe from the [kumodd release
-page](https://github.com/rich-murphey/kumodd/releases/), and move it to C:\Windows.
-This will make it avialable on the command line in a CMD or powershell window.
+page](https://github.com/rich-murphey/kumodd/releases/).  Note that the 'Source code'
+files are not required.  kumodd.exe is a standalone windows command line utility.
 
-After moving it to C:\Windows, open a cmd shell or powershell, and run it.
+
+Next, move kumodd.exe to C:\Windows.  Moving it to C:\Windows will ensure it is in the
+default path, and as a result, is avialable on the command line in a CMD or powershell
+window.
+
+Then, open a cmd shell or powershell, and run it.
 
     kumodd --helpfull
-
-Note that the 'Source code' files are not required.  kumodd.exe is a standalone windows
-command line utility.
-
 
 ## Installing Kmodd on Unix
 
@@ -30,10 +31,10 @@ On Debian or Ubuntu:
 
 ## Setup Kmodd on Windows or Unix
 
-To access Google Drive, two credentails are required: 1) an Oauth ID required for Google
-API use, and 2) an authorization for the specifiic Google Drive account.
+To access Google Drive, two credentails are required: 1) an Oauth ID required to access
+the Google API, and 2) an authorization for the specifiic Google Drive account.
 
-1. Obtain a Google Oauth client ID (required for Google Drive API):
+1. Obtain a Google Oauth client ID (required to access the Google Drive API):
 
     1. [Create a free google cloud account](https://cloud.google.com/billing/docs/how-to/manage-billing-account#create_a_new_billing_account).  
     1. [Login to your Google cloud account](https://console.cloud.google.com).
