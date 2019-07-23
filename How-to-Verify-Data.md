@@ -14,7 +14,7 @@ matches the recorded MD5.
 To retrieve metadata from Google Drive and review accuracy of the data and metadata on
 disk, use the "-list" or "-l" option. 
 ``` shell
-kumodd.py --list pdf -col verify
+kumodd --list pdf -col verify
 Status File MD5  Size      Mod Time  Acc Time  Metadata  fullpath
 valid  match     match     match     match     match     ./My Drive/report_1424.pdf
 ```
@@ -26,13 +26,13 @@ MD5, size, Last Modified, and Last Accessed time are correct.  This also confirm
 whether the MD5 of the metadata match the previously recorded MD5.
 
 ``` shell
-kumodd.py -verify -col verify
+kumodd -verify -col verify
 Status File MD5  Size      Mod Time  Acc Time  Metadata  fullpath
 valid  match     match     match     match     match     ./My Drive/report_1424.pdf
 ```
 To get the above columns plus the MD5s, use:
 ``` shell
-kumodd.py -verify -col md5s
+kumodd -verify -col md5s
 Status File MD5  Size      Mod Time  Acc Time  Metadata  MD5 of File                      MD5 of Metadata                  fullpath
 valid  match     match     match     match     match     5d5550259da199ca9d426ad90f87e60e 216843a1258df13bdfe817e2e52d0c70 ./My Drive/report_1424.pdf
 ```

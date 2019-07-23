@@ -23,7 +23,7 @@ test to select the test folder, -d all to download all file types, and -col test
 select the MD5, status and file name columns.
 
 
-    ./kumodd.py -f test -d all -col test
+    kumodd -f test -d all -col test
     MD5 of File                      Status  Name
     a152337c66a35ac51dda8603011ffc7d valid   389815.html
     0fe512e8859726eebb2111b127a59719 valid   435465.pdf

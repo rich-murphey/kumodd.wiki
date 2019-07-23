@@ -2,7 +2,7 @@
 
 To list all documents (google doc, .doc, .docx, .odt etc), use:
 ``` shell
-kumodd.py -l doc
+kumodd -l doc
 Created (UTC)            Last Modified (UTC)      Remote Path                   Revision   Modified by      Owner            MD5                       
 2019-06-24T05:04:47.055Z 2019-06-24T05:41:17.095Z My Drive/Untitled document    3          Johe Doe         Johe Doe         -
 2019-05-18T06:16:19.084Z 2019-05-18T06:52:49.972Z My Drive/notes.docx           1          Johe Doe         Johe Doe         1376e9bf5fb781c3e428356b4b9aa21c
@@ -28,11 +28,11 @@ video	| Video files
 
 Download (-d) all documents to ./download (the default location):
 
-    kumodd.py -d doc
+    kumodd -d doc
 
 Download (-d) all PDF files to path (-p) /home/user/Desktop/:
 
-    kumodd.py -d pdf -p /home/user/Desktop/
+    kumodd -d pdf -p /home/user/Desktop/
 
 By default, native Google Apps files (docs, sheets and slides) are downloaded in PDF
 format. To instead download them in LibreOffice format, use the '--nopdf' option.
@@ -43,9 +43,9 @@ revisions are saved as filename_(revision id_last modified date).
 
 To download all of the files listed in a previously generated CSV file, use:
 
-    kumodd.py -csv ./filelist-username.csv
+    kumodd -csv ./filelist-username.csv
 
 To verify the files' MD5, size, Last Modified, and Last Accessed time, and MD5 of
 metadata, use:
 
-    kumodd.py -verify -col verify
+    kumodd -verify -col verify

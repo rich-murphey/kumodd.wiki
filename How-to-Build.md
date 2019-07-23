@@ -7,7 +7,7 @@ git clone https://github.com/rich-murphey/kumodd.git
 cd kumodd
 python -m pip install --user -r requirements.txt
 pip install pyinstaller 
-pyinstaller -F kumodd.py
+pyinstaller -F kumodd
 ```
 
 To get debug logs to stdout, set 'log_to_stdout: True' in config.yml.

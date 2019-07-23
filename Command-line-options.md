@@ -1,4 +1,4 @@
-    ./kumodd.py [flags]
+    kumodd [flags]
 
     flags:
       -p,--destination: Destination folder location

@@ -5,7 +5,7 @@ intended to support reproducibility. The configuration file contains:
 ## Selecting Columns for Output
 
 Select a set of columns listed under the 'csv_columns' key.  'owners' is a named set of
-columns.  These columns may be selected using 'kumodd.py -col owners'.  See the [Default
+columns.  These columns may be selected using 'kumodd -col owners'.  See the [Default
 YAML Configuration File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration) for a complete list of named
 column sets.
 

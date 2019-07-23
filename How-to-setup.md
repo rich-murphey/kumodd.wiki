@@ -13,7 +13,7 @@ account.
     git clone https://github.com/rich-murphey/kumodd.git
     cd kumodd
     python3 -m pip install --user -r requirements.txt
-    ./kumodd.py --helpfull
+    kumodd --helpfull
     ```
 
 1. Obtain a Google Oauth client ID (required for Google Drive API):
@@ -33,7 +33,7 @@ account.
 
 1. Authorize kumodd to access the cloud account:
 
-    The first time kumodd is used (e.g. kumodd.py -l all), it will open the
+    The first time kumodd is used (e.g. kumodd -l all), it will open the
     login page in a web browser.
     1. Login to the cloud account. Next, it will request approval.
     1. Click "Approve". Next, kumodd stores the Oauth token in config/gdrive.dat.  
