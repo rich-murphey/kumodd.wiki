@@ -1,12 +1,24 @@
-To setup kumodd, install python and git, then install kumodd and requirements, obtain an
-Oauth ID required for Google API use, and finally, authorize access to the specified
-account.
+Kumodd is a command line utility.
 
-1. Install python 3 and git. Then download kumodd and install the dependencies.
+## Installing Kmodd on Windows
 
-    For Windows, one can download kumod.exe from the [kumodd release page](https://github.com/rich-murphey/kumodd/releases/).
+To install Kumodd on Windows, download kumodd.exe from the [kumodd release
+page](https://github.com/rich-murphey/kumodd/releases/), and move it to C:\Windows.
+This will make it avialable on the command line in a CMD or powershell window.
 
-    On Debian or Ubuntu:
+After moving it to C:\Windows, open a cmd shell or powershell, and run it.
+
+    kumodd --helpfull
+
+Note that the 'Source code' files are not required.  kumodd.exe is a standalone windows
+command line utility.
+
+
+## Installing Kmodd on Unix
+
+To setup kumodd, install python 3 and git, then install kumodd and its requirements.
+
+On Debian or Ubuntu:
 
     ``` shell
     apt install python3 git diff
@@ -15,6 +27,11 @@ account.
     python3 -m pip install --user -r requirements.txt
     kumodd --helpfull
     ```
+
+## Setup Kmodd on Windows or Unix
+
+To access Google Drive, two credentails are required: 1) an Oauth ID required for Google
+API use, and 2) an authorization for the specifiic Google Drive account.
 
 1. Obtain a Google Oauth client ID (required for Google Drive API):
 
@@ -31,7 +48,7 @@ account.
     1. Click the down arrow icon at far right of the new ID.  The ID will download.
     1. Copy the downloaded ID it to kumodd/config/gdrive.json.
 
-1. Authorize kumodd to access the cloud account:
+1. Authorize kumodd to access the specific Google Drive account:
 
     The first time kumodd is used (e.g. kumodd -l all), it will open the
     login page in a web browser.
