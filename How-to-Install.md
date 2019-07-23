@@ -21,13 +21,11 @@ To setup kumodd, install python 3 and git, then install kumodd and its requireme
 
 On Debian or Ubuntu:
 
-    ``` shell
     apt install python3 git diff
     git clone https://github.com/rich-murphey/kumodd.git
     cd kumodd
     python3 -m pip install --user -r requirements.txt
     kumodd --helpfull
-    ```
 
 ## Setup Kmodd on Windows or Unix
 
