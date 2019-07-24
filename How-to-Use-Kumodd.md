@@ -1,7 +1,8 @@
 ## How to Use Kumodd
 
-Kumodd is a command line utility. To run Kumodd, open a shell and invoke it with one or
-more arguments to specify what action to take.
+Kumodd is a command line utility. To run Kumodd, open a shell window (eg. CMD or
+powershell on Windows, or xterm on linux) and invoke it with command line options to
+specify what action to take.
 
 
 To list all documents (google doc, .doc, .docx, .odt etc), use:
