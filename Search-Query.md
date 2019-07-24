@@ -30,6 +30,9 @@ Dates are in RFC3339 format, and the default timezone is UTC.
 
 For more details on the query syntax, see the [Google Drive API Referencce](https://developers.google.com/drive/api/v3/search-shareddrives).
 
+Kumodd retrieves files in the trash. trashed files have the metadata attribute,
+labels.trashed == true.
+
 ## Equivalent Filters
 
 [How to Use Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Use-Kumodd) shows
