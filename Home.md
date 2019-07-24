@@ -1,7 +1,7 @@
 # Kumo (Cloud) Data Dumper
 
-Kumodd downloads files and their metadata from a specified Google
-Drive account in a verifiable forensically sound manner.
+Kumodd is a command line utility that downloads files and their metadata from a
+specified Google Drive account in a verifiable forensically sound manner.
 
 - [Search query to limit files by full text or metadata](https://github.com/rich-murphey/kumodd/wiki/Search-Query)
 - [Export Google Docs, Sheets, Slides as PDF or LibreOffice.](https://github.com/rich-murphey/kumodd/wiki/Command-line-options)
@@ -9,8 +9,8 @@ Drive account in a verifiable forensically sound manner.
 - [Preserve extensive metadata of each file](https://github.com/rich-murphey/kumodd/wiki/Example-Metadata).
 - [Verify preservation of file contents and metadata](https://github.com/rich-murphey/kumodd/wiki/Methods).
 
-## Table of Contents
-* [Wiki Home Page](https://github.com/rich-murphey/kumodd/wiki/Home)
+## User Guide
+* [Overview](https://github.com/rich-murphey/kumodd/wiki/Home)
 * [Usage Examples](https://github.com/rich-murphey/kumodd/wiki/How-to-Use-Kumodd)
 * [How to Install Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Install)
 * [How to Configure Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Configure)
