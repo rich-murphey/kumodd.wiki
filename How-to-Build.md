@@ -5,7 +5,7 @@ manager](https://chocolatey.org/docs/installation), and then:
 choco update -y python git
 git clone https://github.com/rich-murphey/kumodd.git
 cd kumodd
-python -m pip install --user -r requirements.txt
+pip install -r requirements.txt
 pip install pyinstaller 
 pyinstaller -F kumodd
 ```
