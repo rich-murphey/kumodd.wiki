@@ -68,10 +68,9 @@ Verification Methods](https://github.com/rich-murphey/kumodd/wiki/Methods)).  To
 query tool](https://yq.readthedocs.io/), and md5sum may be used.
 
 ``` shell
-yq -y '.|with_entries(select(.key|test("(Link|Match|status|Url|yaml)")|not))' <'download/metadata/john.doe@gmail.com/My Drive/report_1424.pdf.yml'|md5sum
+yq -y '.|with_entries(select(.key|test("(Link|Match|status|Url|yaml|converted)")|not))' <'download/metadata/john.doe@gmail.com/My Drive/report_1424.pdf.yml'|md5sum
 216843a1258df13bdfe817e2e52d0c70  -
 ```
 
 During listing, if there are changes in the metadata, Kumodd will output diffs that
 identify the values that changed between previously saved and Google Drive metadata.
-

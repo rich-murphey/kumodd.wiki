@@ -19,30 +19,34 @@ yamlMD5Match		| match if metadata MD5 on disk = data from Google Drive.
 
 Google Drive has several native file formats, including Docs, Sheets, Slides, Forms, and
 Drawings. These native formats are always converted by Google Drive during upload or
-download, and their available API metadata excludes the size and MD5.  For native files,
-Kumodd computes the size and MD5 in memory immediately after download, prior to writing
-the file to disk, and Kumodd adds them to the metadata.  As a result, metadata for all
-files have a size and MD5 computed prior to writing to disk.
+download, and their available API metadata excludes the size and MD5.  For these native
+files, Kumodd computes the size and MD5 in memory during download, prior to writing the
+file to disk, and Kumodd adds the missing MD5 and size to the metadata.  As a result,
+all files have a size and MD5 computed prior to writing to disk.
 
-For all file types, data is re-read from disk and verified; this is true for for all
-modes of operation: downloading files (-download), downloading metadata (-list), or
-verifying files using local metadata (-verify).  When downloading, if a file exists, but
-any of the MD5, size or Last Modified time differ between Google Drive's reported values
-and the values on disk, then kumodd will re-download the file and save the updated YAML
-metadata. Change detection for native files is limited to the Last Modified time because
-file size and MD5 are not available via the API.  Next, Kumodd will re-read the saved
-file and metadata to ensure
-the MD5, size and time stamp on disk are valid.  
+To verify files, data is always re-read from disk in order to compare the MD5 of the
+data on disk to the MD5 reported by googel drive or computed in memory upon download.
+This is true for for all modes of operation: downloading files (-download), downloading
+metadata (-list), downloading a file list (-csv) or verifying files using locally cached
+metadata (-verify).  
 
-Kumodd also verifies bulk metadata. However, certain metadata are dynamic while others
-are static.  Dynamic items are valid for a limited time after they are downloaded, after
-which a subsequent download retrieves differing values. For example, the value of
-'thumbnailLink' changes every time the metadata is retrieved from Google Drive.  Other
-'Link' and URL values may change after a few weeks.
+When downloading, if a file exists, but any of the MD5, size or Last Modified time
+differ between Google Drive's reported values and the values on disk, then kumodd will
+re-download the file and save the updated YAML metadata.  Next, Kumodd will re-read the
+saved file and metadata to ensure the MD5, size and time stamp on disk are valid.
 
-Kumodd saves the complete metadata in a YAML file.  Before computing the bunk MD5 of the
-metadata, Kumodd removes all dynamic metadata. Dynamic metadata are those having keys
-names containing the words: Link, Match, status, Url or yaml.  When these keys are
-removed, the metadata is reproducible (identical each time retrieved from Google Drive,
-and unique on disk) if the file has not changed.
+Change detection differs for native Google Apps files because the API does not provide a
+size or MD5 for them.  Changes in Google Apps files are detected by the Last Modified
+time alone.
 
+Kumodd also verifies bulk metadata, saved on disk in YAML format. However, certain
+metadata are dynamic while others are static.  Dynamicly generated items are valid for a
+limited time after they are downloaded, after which a subsequent download of metadata
+retrieves differing values. For example, the value of 'thumbnailLink' changes every time
+the metadata is retrieved from Google Drive.  Other 'Link' and URL values change after a
+few weeks. For Google Apps files, dynamicly generated metadata includes the computed MD5
+and size of the converted file. Before computing the MD5 of the YAML metadata, Kumodd
+removes all dynamic metadata. Dynamic metadata are those having keys names containing
+the words: Link, Match, status, Url or yaml.  When these keys are removed, the metadata
+is reproducible (identical each time retrieved from Google Drive, and unique on disk) if
+the file has not changed.

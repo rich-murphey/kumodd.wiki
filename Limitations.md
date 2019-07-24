@@ -1,3 +1,6 @@
+Kumodd will download malware or other abusive files if present. Kumodd does this by
+setting acknowledgeAbuse=true when downloading files from Google Drive.
+
 Using an HTTP proxy on Windows does not work due to unresolved issues with python 3's
 httplib2 on Windows.
 
