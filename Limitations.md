@@ -14,18 +14,13 @@ apply to Drive. Any changes made in Photos will only apply to
 Photos.](https://support.google.com/drive/answer/6156103).
 
 [Google rate limits API
-calls](https://console.cloud.google.com/apis/api/drive.googleapis.com/quotas). Kumodd
-does not batch requests to the Google Drive API.  It makes one API call for each folder,
-one for each file to request all revisions of the file, and one for each download.  For
-each folder, Kumodd request metadata of all files in a folder. For each file, Kumodd
-requests all of the revisions of the given file.  Other than that, requests are not
-batched. Even so, Kumodd is unlikely to exceed these limits when downloading, due to the
-latency of the API.
-
-Default Google API rate limits:
-- 1,000 queries per 100 seconds per user
-- 10,000 queries per 100 seconds
-- 1,000,000,000 queries per day
+calls](https://console.cloud.google.com/apis/api/drive.googleapis.com/quotas) to 1,000
+queries per 100 seconds per user. Kumodd does not batch requests to the Google Drive
+API.  It makes one API call for each folder, one for each file to request all revisions
+of the file, and one for each download.  For each folder, Kumodd request metadata of all
+files in a folder. For each file, Kumodd requests all of the revisions of the given
+file.  Other than that, requests are not batched. Even so, Kumodd is unlikely to exceed
+these limits when downloading, due to the latency of the API.
 
 ## Future Work
 
