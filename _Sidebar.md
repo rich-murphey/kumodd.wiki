@@ -6,6 +6,7 @@
 * [Default Configuration](https://github.com/rich-murphey/kumodd/wiki/Default-configuration)  
 * [How to Search for Files](https://github.com/rich-murphey/kumodd/wiki/Search-Query)  
 * [How to Verify Files](https://github.com/rich-murphey/kumodd/wiki/How-to-Verify-Data)  
+* [Log2Timeline Export](https://github.com/rich-murphey/kumodd/wiki/Log2Timeline-Export)  
 * [Command Line Options](https://github.com/rich-murphey/kumodd/wiki/Command-line-options)  
 * [How to Test Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Test-Kumodd)  
 * [How to Build](https://github.com/rich-murphey/kumodd/wiki/How-to-Build)  
