@@ -38,3 +38,7 @@ select the MD5, status and file name columns.
 
 If kumodd generates the above output exactly, it is functioning correctly.
 
+If you want more extensive testing, [the t5 corpus](http://roussev.net/t5/t5.html) a
+larger cross section of small files from the Govdocs1 data sets. It contains 4,457 html,
+pdf, text, doc, ppt, jpg, xls, and gif files, in 1.9GB of data, 1.2GB compressed.
+vassil@s.uno.edu
