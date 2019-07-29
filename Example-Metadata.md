@@ -46,7 +46,6 @@ ownedByMe: true
   kind: drive#user
   permissionId: '14466611316174614251'
   picture: {url: 'https://lh5.googleusercontent.com/-ptNwlcuNOi8/AAAAAAAAAAI/AAAAAAAAGkE/NRxpYvByBx0/s64/photo.jpg'}
-
 owners:
 - displayName: John Doe
   emailAddress: john.doe@gmail.com
