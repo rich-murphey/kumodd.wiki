@@ -3,9 +3,9 @@ column set is 'normal'.
 
 ``` yaml
 gdrive:
-  csv_prefix: ./filelist-
   gdrive_auth: config/gdrive_config.json
   oauth_id: config/gdrive.dat
+  csv_prefix: ./filelist-
   csv_columns:
     short:
     - [status, 7]
@@ -34,7 +34,7 @@ gdrive:
     - ['owners[*].emailAddress', 20]
     - [fullpath, 50]
     normal:
-    - [title, 20]
+    - [name, 20]
     - [category, 4]
     - [status, 7]
     - [md5Match, 7]
@@ -46,38 +46,36 @@ gdrive:
     - [version, 6]
     - [revision, 8]
     - [ownerNames, 20]
-    - [fileSize, 7]
-    - [modifiedDate, 24]
-    - [createdDate, 24]
+    - [size, 9]
+    - [modifiedTime, 24]
+    - [createdTime, 24
     - [mimeType, 22]
     - [id, 44]
     - [lastModifyingUserName, 22]
     - [md5Checksum, 32]
-    - [modifiedByMeDate, 24]
-    - [lastViewedByMeDate, 24]
+    - [modifiedByMeTime, 24
+    - [lastViewedByMeTime, 24]
     - [shared, 6]
     test:
     - [md5Checksum, 32]
     - [status, 7]
-    - [title, 60]
+    - [name, 60]
 
 csv_title:
-  accTimeMatch: Acc Time
+  accTimeMatch: AccTimeOK
   app: Application
   appDataContents: App Data
   capabilities: Capabilities
   category: Category
   copyRequiresWriterPermission: CopyRequiresWriterPermission
   copyable: Copyable
-  createdDate: Created (UTC)
+  createdTime: Created (UTC)
   downloadUrl: Download
   editable: Editable
   embedLink: Embed
-  etag: Etags
-  explicitlyTrashed: Trashed
+  explicitlyTrashed: Was Trashed
   exportLinks: Export
   fileExtension: EXT
-  fileSize: Size(bytes)
   fullpath: Full Path
   headRevisionId: HeadRevisionId
   iconLink: Icon Link
@@ -85,15 +83,16 @@ csv_title:
   kind: Kind
   labels: Labels
   lastModifyingUserName: Last Mod By
-  lastViewedByMeDate: My Last View
+  lastViewedByMeTime: My Last View
   'lastModifyingUser.emailAddress': Last Mod Email
   local_path: Local Path
   md5Checksum: MD5 of File
-  md5Match: MD5s
+  md5Match: MD5OK
   mimeType: MIME Type
-  modTimeMatch: Mod Time
-  modifiedByMeDate: My Last Mod (UTC)
-  modifiedDate: Last Modified (UTC)
+  modTimeMatch: ModTimeOK
+  modifiedByMeTime: My Last Mod (UTC)
+  modifiedTime: Last Modified (UTC)
+  name: Name
   originalFilename: Original File Name
   ownerNames: Owner
   owners: Owners
@@ -104,12 +103,11 @@ csv_title:
   revision: Revisions
   selfLink: Self Link
   shared: Shared
-  sizeMatch: Size
+  size: Size(bytes)
+  sizeMatch: SizeOK
   spaces: Spaces
   status: Status
-  thumbnailLink: Thumbnail
-  time: Time (UTC)
-  title: Name
+  trashed: In Trash
   user: User
   userPermission: User Permission
   version: Version
@@ -117,4 +115,3 @@ csv_title:
   writersCanShare: CanShare
   yamlMetadataMD5: MD5 of Metadata
 ```
-
