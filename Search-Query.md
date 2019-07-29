@@ -36,6 +36,8 @@ labels.trashed == true.
 Results will include malware or other abusive files if present. Kumodd does this by
 setting acknowledgeAbuse=true when downloading files from Google Drive.
 
+Results will include files in Team drives and Shared drives.
+
 ## Equivalent Filters
 
 Filters are short names for file classifications, such as doc or image.  [How to Use
