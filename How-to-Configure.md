@@ -21,10 +21,8 @@ gdrive:
 Metadata has a tree structure.  To select individual values, lists or dictionaries, use
 [jsonpath syntax](https://github.com/h2non/jsonpath-ng).
 
-In the column set below, "- ['owners[*].emailAddress', 20]" specifies a column containing
-a list of the document owner email addresses, with a fixed width of 20 characters on
-standard output.
-
+In the column set below, 'owners[*].emailAddress' a list of the owner email
+addresses. 20 is the fixed width of the column on standard output.
 
 ``` yaml
 gdrive:
