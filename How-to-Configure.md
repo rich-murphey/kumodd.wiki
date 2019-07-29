@@ -15,7 +15,7 @@ gdrive:
     - [title, 20]
     - [category, 4]
     - [status, 7]
-...
+    ...
 ```
 
 Metadata has a tree structure.  To select individual values, lists or dictionaries, use
