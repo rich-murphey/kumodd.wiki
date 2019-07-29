@@ -47,7 +47,8 @@ using filiters. Each filter has an equivalent query, as follows.
 Filter | Equivalent Query
 :----- | :-----
 all | "" (All files)
-doc | mimetype contains 'application/msword' or  mimetype contains 'application/vnd.openxmlformats-officedocument.wordprocessingml' or mimetype contains 'application/vnd.ms-word' or mimetype contains 'application/vnd.google-apps.document'
+doc | mimetype contains 'application/msword' or  mimetype contains
+'application/vnd.openxmlformats-officedocument.wordprocessingml' or <br/> mimetype contains 'application/vnd.ms-word' or mimetype contains 'application/vnd.google-apps.document'
  xls |  mimetype contains 'application/vnd.ms-excel' or mimetype contains 'application/vnd.openxmlformats-officedocument.spreadsheetml' or mimetype contains 'application/vnd.google-apps.spreadsheet'
  ppt | mimetype contains 'application/vnd.ms-powerpoint' or mimetype contains 'application/vnd.openxmlformats-officedocument.presentationml' or mimetype contains 'application/vnd.google-apps.presentation'
  text |  mimetype contains 'text/'
