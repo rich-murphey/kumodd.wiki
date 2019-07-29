@@ -36,8 +36,7 @@ gdrive:
 ```
 
 Column titles are specified under the csv_title key, below.  Each item translates a
-[jsonpath metadata item](https://github.com/h2non/jsonpath-ng) column value to a column
-title.  Names containing spaces or delimiters must be quoted.
+column value to a column title.  Names containing spaces or delimiters must be quoted.
 
 ``` yaml
 csv_title:
