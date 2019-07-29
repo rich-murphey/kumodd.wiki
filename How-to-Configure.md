@@ -1,11 +1,12 @@
-Command line arguments are used for configuration specific to a data set or case, while
-a YAML file is used for configuration items not specific to a data set or case.  This is
-intended to support reproducibility. The configuration file contains:
-
 ## Selecting Columns for Output
 
 The command line option, -col normal, selects the column set named 'normal' shown
 below.  This is also the default if no -col option is specified.
+
+Below 'normal:' is a set of columns for output. The numbers are the fixed width of
+columns on standard output (CSV export has no limit). The complete list of the column
+sets is shown in [Default YAML Configuration
+File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration).
 
 ``` yaml
 gdrive:
@@ -16,11 +17,6 @@ gdrive:
     - [status, 7]
 ...
 ```
-
-Below 'normal:' is a set of columns for output. The numbers are the fixed width of
-columns on standard output (CSV export has no limit). The complete list of the column
-sets is shown in [Default YAML Configuration
-File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration).
 
 Metadata has a tree structure.  To select individual values, lists or dictionaries, use
 [jsonpath syntax](https://github.com/h2non/jsonpath-ng).
