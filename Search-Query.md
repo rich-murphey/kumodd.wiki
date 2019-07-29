@@ -30,7 +30,7 @@ Dates are in RFC3339 format, and the default timezone is UTC.
 
 For more details on the query syntax, see the [Google Drive API Referencce](https://developers.google.com/drive/api/v3/search-shareddrives).
 
-Results includ files in the trash. Files from the trash have the metadata attribute,
+Results include files in the trash. Files from the trash have the metadata attribute,
 labels.trashed == true.
 
 Results will include malware or other abusive files if present. Kumodd does this by
@@ -38,9 +38,9 @@ setting acknowledgeAbuse=true when downloading files from Google Drive.
 
 ## Equivalent Filters
 
-[How to Use Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Use-Kumodd) shows
-examples of using filiters (eg. doc, pdf, etc). Each filter has an equivalent query, as
-follows.
+Filters are predefined queries for classes of documents.  [How to Use
+Kumodd](https://github.com/rich-murphey/kumodd/wiki/How-to-Use-Kumodd) shows examples of
+using filiters (eg. doc, pdf, etc). Each filter has an equivalent query, as follows.
 
 Filter | Equivalent Query
 :----- | :-----
