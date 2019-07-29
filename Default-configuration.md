@@ -1,4 +1,5 @@
-If config/config.yml does not exist, kumodd will create it, as shown below.
+If config/config.yml does not exist, kumodd will create it, as shown below. The default
+column set is 'normal'.
 
 ``` yaml
 gdrive:

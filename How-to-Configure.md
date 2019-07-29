@@ -4,10 +4,31 @@ intended to support reproducibility. The configuration file contains:
 
 ## Selecting Columns for Output
 
-Select a set of columns listed under the 'csv_columns' key.  'owners' is a named set of
-columns.  These columns may be selected using 'kumodd -col owners'.  See the [Default
-YAML Configuration File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration) for a complete list of named
-column sets.
+The command line option, -col normal, selects the column set named 'normal' shown
+below.  This is also the default if no -col option is specified.
+
+``` yaml
+gdrive:
+  csv_columns:
+    normal:
+    - [title, 20]
+    - [category, 4]
+    - [status, 7]
+...
+```
+
+Below 'normal:' is a set of columns for output. The numbers are the fixed width of
+columns on standard output (CSV export has no limit). The complete list of the column
+sets is shown in [Default YAML Configuration
+File](https://github.com/rich-murphey/kumodd/wiki/Default-configuration).
+
+Metadata has a tree structure.  To select individual values, lists or dictionaries, use
+[jsonpath syntax](https://github.com/h2non/jsonpath-ng).
+
+In the column set below, "- ['owners[*].emailAddress', 20]" specifies a column containing
+a list of the document owner email addresses, with a fixed width of 20 characters on
+standard output.
+
 
 ``` yaml
 gdrive:
@@ -18,16 +39,9 @@ gdrive:
     - [fullpath, 50]
 ```
 
-Select column values using [jsonpath syntax](https://github.com/h2non/jsonpath-ng),
-followed by fixed column width for standard output (CSV export has no limit).
-
-Select individual values, lists or dictionaries. "- ['owners[*].emailAddress', 20]"
-specifies a column containing a list of the document owner email addresses, with a fixed
-width of 20 characters on standard output.
-
-Select column titles under the csv_title key.  Each item translates a [jsonpath metadata
-item](https://github.com/h2non/jsonpath-ng) to a column title.  Names containing spaces
-or delimiters must be quoted.
+Column titles are specified under the csv_title key, below.  Each item translates a
+[jsonpath metadata item](https://github.com/h2non/jsonpath-ng) column value to a column
+title.  Names containing spaces or delimiters must be quoted.
 
 ``` yaml
 csv_title:
