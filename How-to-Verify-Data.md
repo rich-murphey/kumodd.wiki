@@ -74,3 +74,115 @@ yq -y '.|with_entries(select(.key|test("(Link|Match|status|Url|yaml|converted)")
 
 During listing, if there are changes in the metadata, Kumodd will output diffs that
 identify the values that changed between previously saved and Google Drive metadata.
+
+## Reporting Differences in Metadata
+
+When differences in metadata are detected, between on disk and in Google Drive, kumodd
+show a diff on standard output that highlights the rows and columns of metadata
+that changed.
+
+``` shell
+kumodd -col short -l pdf
+Status  Version Full Path
+valid   4       ./My Drive/docs/paper.pdf
+valid   3       ./My Drive/docs/article.pdf
+INVALID 3       ./My Drive/docs/report(3).pdf
+______________________ ./download/metadata/john.doe@gmail.com/./My Drive/docs/report(3).pdf
+  capabilities:
+    canAddChildren: false
+    canChangeCopyRequiresWriterPermission: true
+    canChangeViewersCanCopyContent: true
+    canComment: true
+    canCopy: true
+    canDelete: true
+    canDownload: true
+    canEdit: true
+    canListChildren: false
+    canMoveItemIntoTeamDrive: true
+    canMoveItemOutOfDrive: true
+    canReadRevisions: true
+    canRemoveChildren: false
+    canRename: true
+    canShare: true
+    canTrash: true
+    canUntrash: true
+  category: pdf
+  copyRequiresWriterPermission: false
+- createdTime: '2018-08-04T12:55:13.682Z'
+?                     ^  ------   ^  ^^
++ createdTime: '2018-07-27T05:24:14.659Z'
+?                     ^ +++   +++ ^  ^^
+  explicitlyTrashed: false
+  fileExtension: pdf
+  fullFileExtension: pdf
+  fullpath: ./My Drive/docs/report(3).pdf
+  hasThumbnail: true
+- headRevisionId: 0B4pnT_44hsmZX0c0x22o5ZdaSzyanpUENCVFMWnVvPQ
+- id: 1EEPPXweZb9p5_YsAkT-g8gpkwWhrv86X
++ headRevisionId: 0B4pnT_44h5mT0wZVEdVN63g4ZB4M1ncDNrQmZaU9NPQ
++ id: 1QHwKAAQz08iIjRydOXNPFb182D6wbtvD
+  isAppAuthorized: false
+  kind: drive#file
+  lastModifyingUser:
+    displayName: John Doe
+    emailAddress: john.doe@gmail.com
+    kind: drive#user
+    me: true
+    permissionId: '1466113117414251'
+    photoLink: https://lh5.googleusercontent.com/-ptN2vmCNOi8/AAAAAAAAAAI/AAAAAAAAGkE/NR8xp9YvB2y/s64/photo.jpg
+  md5Checksum: 30428a1e95780c79e738d7d9ba2
+  mimeType: application/pdf
+  modifiedByMe: true
+- modifiedByMeTime: '2018-08-04T12:55:13.682Z'
+?                          ^  ------   ^  ^^
++ modifiedByMeTime: '2018-07-27T05:24:14.659Z'
+?                          ^ +++   +++ ^  ^^
+- modifiedTime: '2018-08-04T12:55:13.682Z'
+?                      ^  ------   ^  ^^
++ modifiedTime: '2018-07-27T05:24:14.659Z'
+?                      ^ +++   +++ ^  ^^
+  name: report.pdf
+  originalFilename: report.pdf
+  ownedByMe: true
+  owners:
+  - displayName: John Doe
+    emailAddress: john.doe@gmail.com
+    kind: drive#user
+    me: true
+    permissionId: '14466111617614251'
+    photoLink: https://lh5.googleusercontent.com/-ptN2vmCNOi8/AAAAAAAAAAI/AAAAAAAAGkE/NR8xp9YvB2y/s64/photo.jpg
+  parents:
+- - 1_DnZ8H9h29V_zZVeaFGfdqX6N
++ - 1nVbNFRPHlA-_L2RW0RnjbIFss
+  path: ./My Drive/0read
+  permissionIds:
+  - '1466613167464251'
+  permissions:
+  - deleted: false
+    displayName: John Doe
+    emailAddress: john.doe@gmail.com
+    id: '1446613167464251'
+    kind: drive#permission
+    photoLink: https://lh5.googleusercontent.com/-ptN2vmCNOi8/AAAAAAAAAAI/AAAAAAAAGkE/NR8xp9YvB2y/s64/photo.jpg
+    role: owner
+    type: user
+  quotaBytesUsed: '25417608'
+  revisions: null
+  shared: false
+  size: '25417608'
+  spaces:
+  - drive
+  starred: false
+  thumbnailVersion: '1'
+  trashed: false
+  version: '3'
+  viewedByMe: true
+- viewedByMeTime: '2018-08-04T12:55:13.682Z'
+?                        ^  ------   ^  ^^
++ viewedByMeTime: '2018-07-27T05:24:14.659Z'
+?                        ^ +++   +++ ^  ^^
+  viewersCanCopyContent: true
+  writersCanShare: true
+_______________________________________________________________________________
+
+```
