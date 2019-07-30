@@ -37,6 +37,10 @@ Status File MD5  Size      Mod Time  Acc Time  Metadata  MD5 of File            
 valid  match     match     match     match     match     5d5550259da199ca9d426ad90f87e60e 216843a1258df13bdfe817e2e52d0c70 ./My Drive/report_1424.pdf
 ```
 
+To verify only the most recent version and ignore previous revisions, use -norevisions.
+This can be significantly faster because with revisions there is one API call per file,
+whereas with -norevisions there is one API call per folder.
+
 ## How to Verify Data Using Other Tools 
 
 The MD5 of the file contents is recorded in the metadata. 
@@ -79,7 +83,7 @@ identify the values that changed between previously saved and Google Drive metad
 
 When differences in metadata are detected, between on disk and in Google Drive, kumodd
 show a diff on standard output that highlights the rows and columns of metadata
-that changed.
+that changed.  To disable reporting of differences, use -nodiffs.
 
 ``` shell
 kumodd -col short -l pdf
